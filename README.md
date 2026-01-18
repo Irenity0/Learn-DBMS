@@ -43,3 +43,5 @@ resources:
   features and API.
 - [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 - [Fumadocs](https://fumadocs.dev) - learn about Fumadocs
+
+ - Theme from tweakcn: https://tweakcn.com/editor/theme
